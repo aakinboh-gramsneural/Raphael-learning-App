@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240">
+  <!-- Caricature "Number 10" - Barça legend style -->
+  <!-- Jersey -->
+  <path d="M 55 190 L 45 240 L 155 240 L 145 190 Z" fill="#A50044"/>
+  <path d="M 75 190 L 70 240 L 100 240 L 100 190 Z" fill="#004D98"/>
+  <path d="M 125 190 L 130 240 L 100 240 L 100 190 Z" fill="#004D98"/>
+  <!-- Jersey collar -->
+  <rect x="82" y="185" width="36" height="12" rx="4" fill="#EDBB00"/>
+  <!-- Number 10 -->
+  <text x="100" y="232" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#EDBB00" text-anchor="middle">10</text>
+  <!-- Sleeves -->
+  <ellipse cx="50" cy="200" rx="14" ry="22" fill="#A50044" transform="rotate(15 50 200)"/>
+  <ellipse cx="150" cy="200" rx="14" ry="22" fill="#A50044" transform="rotate(-15 150 200)"/>
+
+  <!-- Neck -->
+  <rect x="90" y="170" width="20" height="22" fill="#E8A87C"/>
+
+  <!-- Head -->
+  <ellipse cx="100" cy="120" rx="52" ry="55" fill="#F2C9A0"/>
+  <!-- Ears -->
+  <circle cx="48" cy="120" r="10" fill="#F2C9A0"/>
+  <circle cx="152" cy="120" r="10" fill="#F2C9A0"/>
+
+  <!-- Hair -->
+  <path d="M 50 100 Q 55 55 100 55 Q 145 55 150 100 Q 140 75 100 72 Q 60 75 50 100 Z" fill="#4A2C17"/>
+  <!-- Full beard -->
+  <path d="M 55 120 Q 55 175 100 178 Q 145 175 145 120 Q 145 160 100 165 Q 55 160 55 120 Z" fill="#4A2C17"/>
+  <path d="M 62 125 Q 62 168 100 170 Q 138 168 138 125 Q 138 158 100 160 Q 62 158 62 125 Z" fill="#5A3A22"/>
+
+  <!-- Eyes -->
+  <ellipse cx="82" cy="112" rx="9" ry="10" fill="#FFF"/>
+  <ellipse cx="118" cy="112" rx="9" ry="10" fill="#FFF"/>
+  <circle cx="84" cy="114" r="5" fill="#3B6E4F"/>
+  <circle cx="120" cy="114" r="5" fill="#3B6E4F"/>
+  <!-- Eyebrows -->
+  <path d="M 72 98 Q 82 93 92 98" stroke="#4A2C17" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M 108 98 Q 118 93 128 98" stroke="#4A2C17" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <!-- Nose -->
+  <path d="M 100 118 L 95 132 Q 100 137 105 132 Z" fill="#E8A87C"/>
+
+  <!-- Smile under beard -->
+  <path d="M 85 148 Q 100 158 115 148" stroke="#7A4A28" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M 90 150 Q 100 156 110 150" stroke="#FFF" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>

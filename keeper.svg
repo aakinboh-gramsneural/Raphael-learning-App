@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240">
+  <!-- The Goalkeeper - cartoon villain keeper (generic) -->
+  <!-- Jersey (keeper green) -->
+  <path d="M 55 190 L 45 240 L 155 240 L 145 190 Z" fill="#1B7A3D"/>
+  <rect x="82" y="185" width="36" height="12" rx="4" fill="#0F5528"/>
+  <!-- Sleeves -->
+  <ellipse cx="50" cy="200" rx="14" ry="22" fill="#1B7A3D" transform="rotate(15 50 200)"/>
+  <ellipse cx="150" cy="200" rx="14" ry="22" fill="#1B7A3D" transform="rotate(-15 150 200)"/>
+  <!-- Goalkeeper gloves (big!) -->
+  <ellipse cx="42" cy="228" rx="16" ry="14" fill="#F2C9A0" stroke="#C68863" stroke-width="2"/>
+  <ellipse cx="158" cy="228" rx="16" ry="14" fill="#F2C9A0" stroke="#C68863" stroke-width="2"/>
+  <circle cx="36" cy="220" r="5" fill="#F2C9A0" stroke="#C68863" stroke-width="2"/>
+  <circle cx="44" cy="217" r="5" fill="#F2C9A0" stroke="#C68863" stroke-width="2"/>
+  <circle cx="156" cy="220" r="5" fill="#F2C9A0" stroke="#C68863" stroke-width="2"/>
+  <circle cx="164" cy="217" r="5" fill="#F2C9A0" stroke="#C68863" stroke-width="2"/>
+
+  <!-- Neck -->
+  <rect x="90" y="170" width="20" height="22" fill="#E8A87C"/>
+
+  <!-- Head -->
+  <ellipse cx="100" cy="120" rx="48" ry="52" fill="#F2C9A0"/>
+  <circle cx="52" cy="120" r="9" fill="#F2C9A0"/>
+  <circle cx="148" cy="120" r="9" fill="#F2C9A0"/>
+
+  <!-- Bald head with side hair -->
+  <path d="M 55 95 Q 60 70 100 68 Q 140 70 145 95 Q 138 78 100 76 Q 62 78 55 95 Z" fill="#2A1A10"/>
+  <ellipse cx="58" cy="108" rx="9" ry="18" fill="#2A1A10"/>
+  <ellipse cx="142" cy="108" rx="9" ry="18" fill="#2A1A10"/>
+
+  <!-- Determined eyes -->
+  <ellipse cx="82" cy="114" rx="10" ry="9" fill="#FFF"/>
+  <ellipse cx="118" cy="114" rx="10" ry="9" fill="#FFF"/>
+  <circle cx="84" cy="115" r="5" fill="#333"/>
+  <circle cx="120" cy="115" r="5" fill="#333"/>
+  <!-- Focused eyebrows -->
+  <path d="M 70 103 L 94 108" stroke="#2A1A10" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 130 103 L 106 108" stroke="#2A1A10" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Nose -->
+  <path d="M 100 120 L 95 134 Q 100 138 105 134 Z" fill="#E8A87C"/>
+
+  <!-- Gritted smile -->
+  <path d="M 84 148 Q 100 156 116 148" stroke="#333" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <rect x="86" y="150" width="28" height="4" rx="2" fill="#FFF"/>
+</svg>

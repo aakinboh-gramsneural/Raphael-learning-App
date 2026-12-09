@@ -39,6 +39,12 @@
   <line x1="145" y1="128" x2="120" y2="128" stroke="#333" stroke-width="2"/>
   <line x1="145" y1="136" x2="120" y2="134" stroke="#333" stroke-width="2"/>
   
+  <!-- Barça headband -->
+  <path d="M 55 88 Q 100 70 145 88 L 143 100 Q 100 82 57 100 Z" fill="#004D98"/>
+  <path d="M 75 82 Q 100 74 125 82 L 124 91 Q 100 83 76 91 Z" fill="#A50044"/>
+  <!-- Barça badge on ear -->
+  <circle cx="65" cy="75" r="8" fill="#004D98" stroke="#EDBB00" stroke-width="2"/>
+  
   <!-- Bow on head -->
   <ellipse cx="80" cy="60" rx="18" ry="12" fill="#FF69B4" transform="rotate(-30 80 60)"/>
   <ellipse cx="120" cy="60" rx="18" ry="12" fill="#FF69B4" transform="rotate(30 120 60)"/>

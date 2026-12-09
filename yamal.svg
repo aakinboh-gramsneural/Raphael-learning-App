@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240">
+  <!-- Caricature "Number 19" - young Barça winger style -->
+  <!-- Jersey -->
+  <path d="M 55 190 L 45 240 L 155 240 L 145 190 Z" fill="#004D98"/>
+  <path d="M 88 190 L 84 240 L 116 240 L 112 190 Z" fill="#A50044"/>
+  <!-- Collar -->
+  <rect x="82" y="185" width="36" height="12" rx="4" fill="#EDBB00"/>
+  <!-- Number 19 -->
+  <text x="100" y="232" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#EDBB00" text-anchor="middle">19</text>
+  <!-- Sleeves -->
+  <ellipse cx="50" cy="200" rx="14" ry="22" fill="#004D98" transform="rotate(15 50 200)"/>
+  <ellipse cx="150" cy="200" rx="14" ry="22" fill="#004D98" transform="rotate(-15 150 200)"/>
+
+  <!-- Neck -->
+  <rect x="90" y="170" width="20" height="22" fill="#C68863"/>
+
+  <!-- Head -->
+  <ellipse cx="100" cy="120" rx="50" ry="52" fill="#D9A06B"/>
+  <!-- Ears -->
+  <circle cx="50" cy="120" r="10" fill="#D9A06B"/>
+  <circle cx="150" cy="120" r="10" fill="#D9A06B"/>
+
+  <!-- Curly hair -->
+  <circle cx="70" cy="80" r="16" fill="#26170D"/>
+  <circle cx="88" cy="70" r="17" fill="#26170D"/>
+  <circle cx="107" cy="68" r="17" fill="#26170D"/>
+  <circle cx="125" cy="76" r="16" fill="#26170D"/>
+  <circle cx="135" cy="92" r="13" fill="#26170D"/>
+  <circle cx="63" cy="95" r="13" fill="#26170D"/>
+  <path d="M 62 85 Q 65 65 100 62 Q 135 65 138 85 Q 120 75 100 76 Q 80 75 62 85 Z" fill="#26170D"/>
+
+  <!-- Eyes (wide, young) -->
+  <ellipse cx="82" cy="112" rx="10" ry="11" fill="#FFF"/>
+  <ellipse cx="118" cy="112" rx="10" ry="11" fill="#FFF"/>
+  <circle cx="84" cy="114" r="5.5" fill="#4A2C17"/>
+  <circle cx="120" cy="114" r="5.5" fill="#4A2C17"/>
+  <circle cx="86" cy="112" r="2" fill="#FFF"/>
+  <circle cx="122" cy="112" r="2" fill="#FFF"/>
+  <!-- Eyebrows -->
+  <path d="M 72 97 Q 82 92 92 97" stroke="#26170D" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M 108 97 Q 118 92 128 97" stroke="#26170D" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <!-- Nose -->
+  <path d="M 100 118 L 96 132 Q 100 136 104 132 Z" fill="#C68863"/>
+
+  <!-- Big happy smile -->
+  <path d="M 82 145 Q 100 160 118 145" stroke="#7A4A28" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M 87 148 Q 100 158 113 148" stroke="#FFF" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- Blush -->
+  <circle cx="68" cy="135" r="8" fill="#E8998D" opacity="0.5"/>
+  <circle cx="132" cy="135" r="8" fill="#E8998D" opacity="0.5"/>
+</svg>
