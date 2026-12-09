@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lire - Apprendre à Lire</title>
+    <link rel="stylesheet" href="main-style.css">
+    <link rel="stylesheet" href="lire-style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <h1>📚 Visual–spatial Math CP</h1>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="home.html">
+                        <span class="icon">🏠</span>
+                        <span class="text">Accueil</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="nombres-quantites.html">
+                        <span class="icon">🔢</span>
+                        <span class="text">Nombres et Quantités</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html">
+                        <span class="icon">🎯</span>
+                        <span class="text">Dizaines et Unités</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="decomposition.html">
+                        <span class="icon">🧮</span>
+                        <span class="text">Calculer</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="apprendre.html">
+                        <span class="icon">📚</span>
+                        <span class="text">Apprendre</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="time.html">
+                        <span class="icon">⏰</span>
+                        <span class="text">Time</span>
+                    </a>
+                </li>
+                <li class="nav-item active">
+                    <a href="lire.html">
+                        <span class="icon">📖</span>
+                        <span class="text">Lire</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="game-container">
+                <div class="header">
+                    <h1>📖 Apprendre à Lire 📖</h1>
+                    <div class="score-display">
+                        <span>Score: <span id="score">0</span></span>
+                    </div>
+                </div>
+
+                <!-- Activity Selector -->
+                <div class="activity-selector">
+                    <button class="activity-btn active" data-activity="letters">🔤 Lettres</button>
+                    <button class="activity-btn" data-activity="syllables">🎵 Syllabes</button>
+                    <button class="activity-btn" data-activity="words">📝 Mots</button>
+                    <button class="activity-btn" data-activity="sentences">📚 Phrases</button>
+                </div>
+
+                <!-- Letters Activity -->
+                <div class="activity-content" id="letters-activity">
+                    <h2>Reconnais les Lettres!</h2>
+                    <div class="letter-display">
+                        <div class="big-letter" id="current-letter">A</div>
+                        <button class="btn-sound" id="play-letter-sound">🔊 Écouter</button>
+                    </div>
+                    <div class="letter-choices" id="letter-choices"></div>
+                </div>
+
+                <!-- Syllables Activity -->
+                <div class="activity-content hidden" id="syllables-activity">
+                    <h2>Forme les Syllabes!</h2>
+                    <div class="syllable-display">
+                        <div class="big-syllable" id="current-syllable">BA</div>
+                        <button class="btn-sound" id="play-syllable-sound">🔊 Écouter</button>
+                    </div>
+                    <div class="syllable-choices" id="syllable-choices"></div>
+                </div>
+
+                <!-- Words Activity -->
+                <div class="activity-content hidden" id="words-activity">
+                    <h2>Lis les Mots!</h2>
+                    <div class="word-display">
+                        <div class="word-image" id="word-image">🐱</div>
+                        <button class="btn-sound" id="play-word-sound">🔊 Écouter le mot</button>
+                    </div>
+                    <div class="word-choices" id="word-choices"></div>
+                </div>
+
+                <!-- Sentences Activity -->
+                <div class="activity-content hidden" id="sentences-activity">
+                    <h2>Complète la Phrase!</h2>
+                    <div class="sentence-display">
+                        <div class="sentence-text" id="sentence-text">Le chat est ___</div>
+                        <button class="btn-sound" id="play-sentence-sound">🔊 Écouter</button>
+                    </div>
+                    <div class="sentence-choices" id="sentence-choices"></div>
+                </div>
+
+                <!-- Feedback -->
+                <div class="feedback" id="feedback"></div>
+                <div class="celebration" id="celebration"></div>
+            </div>
+        </main>
+    </div>
+
+    <script src="compat.js"></script>
+    <script src="lire-script.js"></script>
+</body>
+</html>

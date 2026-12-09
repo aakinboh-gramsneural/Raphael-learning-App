@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Léo et Sophie - Dizaines et Unités</title>
+    <link rel="stylesheet" href="main-style.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <h1>📚 Visual–spatial Math CP</h1>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="home.html">
+                        <span class="icon">🏠</span>
+                        <span class="text">Accueil</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="nombres-quantites.html">
+                        <span class="icon">🔢</span>
+                        <span class="text">Nombres et Quantités</span>
+                    </a>
+                </li>
+                <li class="nav-item active">
+                    <a href="index.html">
+                        <span class="icon">🎯</span>
+                        <span class="text">Dizaines et Unités</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="decomposition.html">
+                        <span class="icon">🧮</span>
+                        <span class="text">Calculer</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="apprendre.html">
+                        <span class="icon">📚</span>
+                        <span class="text">Apprendre</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="lire.html">
+                        <span class="icon">📖</span>
+                        <span class="text">Lire</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="time.html">
+                        <span class="icon">⏰</span>
+                        <span class="text">Time</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+    <div class="game-container">
+        <div class="header">
+            <h1>📚 Apprends les Dizaines et Unités! 📚</h1>
+            <div class="score">
+                <span>Score: <span id="score">0</span></span>
+                <span>Niveau: <span id="level">1</span></span>
+            </div>
+        </div>
+
+        <div class="characters">
+            <div class="character leo" id="leo">
+                <div class="speech-bubble" id="leo-speech"></div>
+                <img src="leo-lion.svg" alt="Léo" class="character-img">
+            </div>
+            <div class="character sophie" id="sophie">
+                <div class="speech-bubble" id="sophie-speech"></div>
+                <img src="sophie-mouse.svg" alt="Sophie" class="character-img sophie-img">
+            </div>
+        </div>
+
+        <div class="question-area">
+            <h2 id="question">Clique sur JOUER pour commencer!</h2>
+            <div class="number-display-container">
+                <div id="number-display" class="number-display"></div>
+            </div>
+        </div>
+
+        <div class="answer-area">
+            <h3>Glisse les chiffres dans les bonnes boîtes:</h3>
+            <div class="answer-grid">
+                <div class="answer-box">
+                    <label>Dizaines</label>
+                    <div class="digit-drop-zone" id="tens-drop-zone" data-type="tens">
+                        <span class="placeholder">?</span>
+                    </div>
+                </div>
+                <div class="answer-box">
+                    <label>Unités</label>
+                    <div class="digit-drop-zone" id="ones-drop-zone" data-type="ones">
+                        <span class="placeholder">?</span>
+                    </div>
+                </div>
+            </div>
+            <div class="equation-display" id="equation-display" style="display: none;"></div>
+        </div>
+
+        <div class="visual-blocks" id="visual-blocks-section" style="display: none;">
+            <h3>Regarde:</h3>
+            <div class="visual-display">
+                <div class="visual-section">
+                    <div class="visual-label">Dizaines (🟦 = 10 Unités)</div>
+                    <div id="tens-visual" class="visual-container"></div>
+                </div>
+                <div class="visual-section">
+                    <div class="visual-label">Unités (🍬 = 1)</div>
+                    <div id="ones-visual" class="visual-container"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="buttons">
+            <button id="check-btn" class="btn btn-check">✓ Vérifier</button>
+            <button id="play-btn" class="btn btn-play">📚 Jouer</button>
+            <button id="music-btn" class="btn btn-music">🎵 Musique</button>
+        </div>
+
+        <div class="celebration" id="celebration"></div>
+
+        <!-- GramsNeural Footer -->
+        <div class="gramsneural-footer">
+            <img src="gramsneural-logo.svg" alt="Technology by GrammsNeural(FR)" class="gramsneural-logo">
+        </div>
+    </div>
+        </main>
+    </div>
+
+    <!-- AI Integration Scripts -->
+    <script src="script.js"></script>
+    <script src="compat.js"></script>
+</body>
+</html>

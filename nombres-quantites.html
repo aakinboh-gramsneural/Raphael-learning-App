@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nombres et Quantités</title>
+    <link rel="stylesheet" href="main-style.css">
+    <link rel="stylesheet" href="nombres-style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <h1>📚 Visual–spatial Math CP</h1>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="home.html">
+                        <span class="icon">🏠</span>
+                        <span class="text">Accueil</span>
+                    </a>
+                </li>
+                <li class="nav-item active">
+                    <a href="nombres-quantites.html">
+                        <span class="icon">🔢</span>
+                        <span class="text">Nombres et Quantités</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html">
+                        <span class="icon">🎯</span>
+                        <span class="text">Dizaines et Unités</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="decomposition.html">
+                        <span class="icon">🧮</span>
+                        <span class="text">Calculer</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="apprendre.html">
+                        <span class="icon">📚</span>
+                        <span class="text">Apprendre</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="lire.html">
+                        <span class="icon">📖</span>
+                        <span class="text">Lire</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="time.html">
+                        <span class="icon">⏰</span>
+                        <span class="text">Time</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="game-container">
+                <div class="header">
+                    <h1>🔢 Nombres et Quantités 🔢</h1>
+                    <div class="score-display">
+                        <span>Score: <span id="score">0</span></span>
+                    </div>
+                </div>
+
+                <!-- Activity Selector -->
+                <div class="activity-selector">
+                    <button class="activity-btn" data-activity="count">Compter 0-100</button>
+                    <button class="activity-btn" data-activity="tens-units">Dizaines et Unités</button>
+                    <button class="activity-btn" data-activity="recognize">Reconnaître</button>
+                    <button class="activity-btn" data-activity="quantity">Quantité</button>
+                    <button class="activity-btn" data-activity="compare">Comparer</button>
+                    <button class="activity-btn" data-activity="ranger">🔢 Ranger les nombres</button>
+                </div>
+
+                <!-- Activity 1: Compter 0-100 -->
+                <div class="activity-content" id="count-activity">
+                    <h2>Compte les objets!</h2>
+                    <div class="objects-container" id="objects-container"></div>
+                    <div class="answer-section">
+                        <h3>Combien y en a-t-il?</h3>
+                        <div class="number-input-area">
+                            <button class="num-btn" id="decrease-btn">-</button>
+                            <input type="number" id="count-input" value="0" min="0" max="100">
+                            <button class="num-btn" id="increase-btn">+</button>
+                        </div>
+                        <button class="btn-verify" id="verify-count">✓ Vérifier</button>
+                    </div>
+                </div>
+
+                <!-- Activity 1b: Dizaines et Unités -->
+                <div class="activity-content hidden" id="tens-units-activity">
+                    <h2>Groupe les étoiles par 10!</h2>
+                    <div class="tens-units-area">
+                        <div class="objects-pool-section">
+                            <h3>Étoiles:</h3>
+                            <div class="loose-objects" id="loose-objects"></div>
+                        </div>
+                        <div class="grouping-section">
+                            <div class="tens-section">
+                                <h3>Groupes de 10 (Dizaines)</h3>
+                                <div class="tens-boxes" id="tens-boxes"></div>
+                            </div>
+                            <div class="units-section">
+                                <h3>Étoiles seules (Unités)</h3>
+                                <div class="units-box" id="units-box"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="answer-display">
+                        <div class="answer-equation">
+                            <span id="tens-count-display">0</span> dizaines + <span id="units-count-display">0</span> unités = <span id="total-display">0</span>
+                        </div>
+                        <button class="btn-verify" id="verify-tens-units">✓ Vérifier</button>
+                    </div>
+                </div>
+
+                <!-- Activity 2: Reconnaître les nombres -->
+                <div class="activity-content hidden" id="recognize-activity">
+                    <h2>Clique sur le bon nombre!</h2>
+                    <div class="audio-prompt">
+                        <button class="btn-listen" id="listen-btn">🔊 Écouter</button>
+                        <div class="number-display-large" id="number-shown"></div>
+                    </div>
+                    <div class="number-choices" id="number-choices"></div>
+                </div>
+
+                <!-- Activity 3: Associer nombre et quantité -->
+                <div class="activity-content hidden" id="quantity-activity">
+                    <h2>Glisse les objets pour faire le bon nombre!</h2>
+                    <div class="target-number">
+                        <span>Fais</span>
+                        <span class="big-number" id="target-number">5</span>
+                        <span>objets</span>
+                    </div>
+                    <div class="drag-area">
+                        <div class="objects-pool" id="objects-pool"></div>
+                        <div class="drop-zone" id="quantity-drop-zone">
+                            <p>Glisse les objets ici</p>
+                        </div>
+                    </div>
+                    <div class="current-count">
+                        Tu as: <span id="current-count">0</span>
+                    </div>
+                </div>
+
+                <!-- Activity 4: Comparer -->
+                <div class="activity-content hidden" id="compare-activity">
+                    <h2>Qui a le plus de bonbons?</h2>
+                    <div class="comparison-area">
+                        <div class="character-box" id="left-character">
+                            <img src="leo-lion.svg" alt="Léo">
+                            <div class="character-name">Léo</div>
+                            <div class="candies-display" id="left-candies"></div>
+                            <div class="candy-count" id="left-count">0</div>
+                        </div>
+                        
+                        <div class="comparison-buttons">
+                            <button class="compare-btn" data-answer="left">
+                                <span class="symbol">></span>
+                                <span class="label">Plus grand</span>
+                            </button>
+                            <button class="compare-btn" data-answer="equal">
+                                <span class="symbol">=</span>
+                                <span class="label">Autant</span>
+                            </button>
+                            <button class="compare-btn" data-answer="right">
+                                <span class="symbol"><</span>
+                                <span class="label">Moins grand</span>
+                            </button>
+                        </div>
+                        
+                        <div class="character-box" id="right-character">
+                            <img src="sophie-mouse.svg" alt="Sophie">
+                            <div class="character-name">Sophie</div>
+                            <div class="candies-display" id="right-candies"></div>
+                            <div class="candy-count" id="right-count">0</div>
+                        </div>
+                    </div>
+                    <button class="btn-next" id="next-compare">Suivant ➡️</button>
+                </div>
+
+                <!-- Activity 5: Ranger les nombres -->
+                <div class="activity-content hidden" id="ranger-activity">
+                    <h2>Range les nombres du plus petit au plus grand</h2>
+                    
+                    <div class="ordering-container">
+                        <!-- Instructions -->
+                        <div class="ordering-instructions">
+                            <div class="instruction-text" id="ordering-instruction">
+                                Glisse les nombres pour les ranger du plus petit au plus grand !
+                            </div>
+                            <button class="btn-listen" id="ordering-listen">🔊 Écouter</button>
+                        </div>
+                        
+                        <!-- Numbers to sort -->
+                        <div class="numbers-pool">
+                            <h3>Nombres à ranger:</h3>
+                            <div class="draggable-numbers" id="draggable-numbers"></div>
+                        </div>
+                        
+                        <!-- Drop zones for ordering -->
+                        <div class="ordering-zones">
+                            <h3>Range-les ici:</h3>
+                            <div class="drop-zones" id="drop-zones"></div>
+                        </div>
+                        
+                        <!-- Verification -->
+                        <div class="ordering-controls">
+                            <button class="btn-verify" id="verify-ordering">✓ Vérifier</button>
+                            <button class="btn-action" id="new-ordering">🔢 Nouveaux nombres</button>
+                        </div>
+                        
+                        <!-- Optional questions -->
+                        <div class="number-questions hidden" id="number-questions">
+                            <h3>Question bonus:</h3>
+                            <div class="question-text" id="question-text">Quel nombre vient avant 5 ?</div>
+                            <div class="question-choices" id="question-choices"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feedback -->
+                <div class="feedback" id="feedback"></div>
+                <div class="celebration" id="celebration"></div>
+
+                <!-- GramsNeural Footer -->
+                <div class="gramsneural-footer">
+                    <img src="gramsneural-logo.svg" alt="Technology by GrammsNeural(FR)" class="gramsneural-logo">
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- AI Integration Scripts -->
+    <script src="compat.js"></script>
+    <script src="nombres-script.js"></script>
+</body>
+</html>

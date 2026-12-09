@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🧮 Calculer</title>
+    <link rel="stylesheet" href="main-style.css">
+    <link rel="stylesheet" href="decomposition-style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <h1>📚 Visual–spatial Math CP</h1>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="home.html">
+                        <span class="icon">🏠</span>
+                        <span class="text">Accueil</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="nombres-quantites.html">
+                        <span class="icon">🔢</span>
+                        <span class="text">Nombres et Quantités</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html">
+                        <span class="icon">🎯</span>
+                        <span class="text">Dizaines et Unités</span>
+                    </a>
+                </li>
+                <li class="nav-item active">
+                    <a href="decomposition.html">
+                        <span class="icon">🧮</span>
+                        <span class="text">Calculer</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="apprendre.html">
+                        <span class="icon">📚</span>
+                        <span class="text">Apprendre</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="lire.html">
+                        <span class="icon">📖</span>
+                        <span class="text">Lire</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="time.html">
+                        <span class="icon">⏰</span>
+                        <span class="text">Time</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="game-container">
+                <div class="header">
+                    <h1>🧮 Calculer 🧮</h1>
+                    <div class="score-display">
+                        <span>Score: <span id="score">0</span></span>
+                    </div>
+                </div>
+
+                <!-- Activity Selector -->
+                <div class="activity-selector">
+                    <button class="activity-btn active" data-activity="partager">🍬 Partage les Bonbons!</button>
+                    <button class="activity-btn" data-activity="ajouter">➕ Ajouter</button>
+                    <button class="activity-btn" data-activity="enlever">➖ Enlever</button>
+                    <button class="activity-btn" data-activity="histoires">📖 Histoires de calcul</button>
+                </div>
+
+                <!-- Partager Activity -->
+                <div class="activity-content" id="partager-activity">
+                    <!-- Number Selection -->
+                    <div class="number-selection">
+                        <h2>Choisis un nombre:</h2>
+                        <div class="number-buttons">
+                            <button class="btn-num" data-num="1">1</button>
+                            <button class="btn-num" data-num="2">2</button>
+                            <button class="btn-num" data-num="3">3</button>
+                            <button class="btn-num" data-num="4">4</button>
+                            <button class="btn-num active" data-num="5">5</button>
+                            <button class="btn-num" data-num="6">6</button>
+                            <button class="btn-num" data-num="7">7</button>
+                            <button class="btn-num" data-num="8">8</button>
+                            <button class="btn-num" data-num="9">9</button>
+                            <button class="btn-num" data-num="10">10</button>
+                        </div>
+                    </div>
+
+                    <!-- Main Game Area -->
+                    <div class="game-area">
+                        <div class="side-by-side">
+                            <!-- Tree Diagram -->
+                            <div class="tree-section">
+                                <h3>Arbre de Décomposition</h3>
+                                <div class="tree-diagram">
+                                    <div class="tree-top">
+                                        <div class="tree-number total-number" id="tree-total">5</div>
+                                        <div class="tree-candies" id="tree-candies-top">🍬🍬🍬🍬🍬</div>
+                                    </div>
+                                    <div class="tree-branches">
+                                        <svg class="branch-lines" viewBox="0 0 300 100">
+                                            <line x1="150" y1="0" x2="75" y2="100" stroke="#2d3561" stroke-width="4"/>
+                                            <line x1="150" y1="0" x2="225" y2="100" stroke="#2d3561" stroke-width="4"/>
+                                        </svg>
+                                    </div>
+                                    <div class="tree-bottom">
+                                        <div class="tree-part left-part">
+                                            <div class="tree-number part-number" id="tree-left">?</div>
+                                            <div class="tree-candies" id="tree-candies-left"></div>
+                                        </div>
+                                        <div class="tree-part right-part">
+                                            <div class="tree-number part-number" id="tree-right">?</div>
+                                            <div class="tree-candies" id="tree-candies-right"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Interactive Candy Area -->
+                            <div class="candy-interaction">
+                                <h3>Glisse les bonbons dans les boîtes!</h3>
+                                <div class="candy-pool" id="candy-pool"></div>
+                                
+                                <div class="boxes-row">
+                                    <div class="candy-box left-box">
+                                        <div class="box-label">Boîte 1</div>
+                                        <div class="drop-zone" id="left-zone"></div>
+                                        <div class="box-count" id="left-count">0</div>
+                                    </div>
+                                    
+                                    <div class="candy-box right-box">
+                                        <div class="box-label">Boîte 2</div>
+                                        <div class="drop-zone" id="right-zone"></div>
+                                        <div class="box-count" id="right-count">0</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Equation Display -->
+                        <div class="equation-section">
+                            <div class="equation-display" id="equation-display">
+                                <span id="left-num">?</span>
+                                <span class="plus">+</span>
+                                <span id="right-num">?</span>
+                                <span class="equals">=</span>
+                                <span id="total-num">5</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Controls -->
+                    <div class="controls">
+                        <button id="reset-btn" class="btn-control">🔄 Recommencer</button>
+                        <button id="new-btn" class="btn-control">✨ Nouveau</button>
+                    </div>
+
+                    <!-- Discoveries -->
+                    <div class="discoveries">
+                        <h3>🌟 Toutes les façons de faire <span id="disc-num">5</span>:</h3>
+                        <div class="discoveries-grid" id="discoveries-grid"></div>
+                    </div>
+
+                    <div class="speech-bubble" id="speech"></div>
+                    <div class="celebration" id="celebration"></div>
+                </div> <!-- End partager-activity -->
+
+        <!-- Ajouter Activity -->
+        <div class="activity-content hidden" id="ajouter-activity">
+            <h2>Ajoute les objets!</h2>
+            
+            <div class="addition-container">
+                <!-- Visual Problem Display -->
+                <div class="visual-problem">
+                    <div class="problem-text">
+                        <span id="problem-text">Compte tous les objets!</span>
+                    </div>
+                    
+                    <div class="addition-visual">
+                        <div class="group-container">
+                            <div class="objects-group first-group" id="first-group">
+                                <div class="group-label">Premier groupe</div>
+                                <div class="objects-display" id="first-objects"></div>
+                                <div class="count-bubble" id="first-count">3</div>
+                            </div>
+                            
+                            <div class="plus-sign">
+                                <span class="big-plus">➕</span>
+                                <div class="plus-label">Plus</div>
+                            </div>
+                            
+                            <div class="objects-group second-group" id="second-group">
+                                <div class="group-label">Deuxième groupe</div>
+                                <div class="objects-display" id="second-objects"></div>
+                                <div class="count-bubble" id="second-count">2</div>
+                            </div>
+                            
+                            <div class="equals-sign">
+                                <span class="big-equals">=</span>
+                                <div class="equals-label">Égale</div>
+                            </div>
+                            
+                            <div class="total-group" id="total-group">
+                                <div class="group-label">Total</div>
+                                <div class="total-display" id="total-objects"></div>
+                                <div class="answer-input">
+                                    <input type="number" id="addition-answer" min="0" max="20" placeholder="?">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Interactive Counting -->
+                <div class="counting-help">
+                    <button class="btn-count" id="count-first">👆 Compte le 1er groupe</button>
+                    <button class="btn-count" id="count-second">👆 Compte le 2ème groupe</button>
+                    <button class="btn-count" id="count-all">👆 Compte tout</button>
+                </div>
+                
+                <!-- Answer Section -->
+                <div class="answer-section">
+                    <div class="equation-display" id="equation-display">
+                        <span id="eq-first">3</span> + <span id="eq-second">2</span> = <span id="eq-total">?</span>
+                    </div>
+                    <div class="action-buttons">
+                        <button class="btn-verify" id="verify-addition">✓ Vérifier</button>
+                        <button class="btn-action" id="new-addition">🎲 Nouveau Calcul</button>
+                    </div>
+                </div>
+                
+                <!-- Visual Feedback -->
+                <div class="visual-feedback" id="visual-feedback"></div>
+            </div>
+        </div>
+
+        <!-- Enlever Activity -->
+        <div class="activity-content hidden" id="enlever-activity">
+            <h2>Enlève les objets!</h2>
+            
+            <div class="subtraction-container">
+                <!-- Visual Problem Display -->
+                <div class="visual-problem">
+                    <div class="problem-text">
+                        <span id="subtraction-problem-text">Enlève les objets barrés!</span>
+                    </div>
+                    
+                    <div class="subtraction-visual">
+                        <div class="subtraction-steps">
+                            <!-- Step 1: Starting objects -->
+                            <div class="step-container">
+                                <div class="step-label">On commence avec:</div>
+                                <div class="objects-display" id="start-objects"></div>
+                                <div class="count-bubble" id="start-count-display">8</div>
+                            </div>
+                            
+                            <!-- Step 2: Objects to remove -->
+                            <div class="step-container">
+                                <div class="step-label">On enlève:</div>
+                                <div class="objects-display crossed-out" id="remove-objects"></div>
+                                <div class="count-bubble remove-count" id="remove-count-display">3</div>
+                            </div>
+                            
+                            <!-- Step 3: Remaining objects -->
+                            <div class="step-container">
+                                <div class="step-label">Il reste:</div>
+                                <div class="objects-display" id="remaining-objects"></div>
+                                <div class="count-bubble result" id="remaining-count-display">?</div>
+                            </div>
+                        </div>
+                        
+                        <!-- Interactive demonstration -->
+                        <div class="demonstration-area">
+                            <div class="demo-label">Regarde la démonstration:</div>
+                            <div class="demo-objects" id="demo-objects"></div>
+                            <button class="btn-demo" id="show-removal">👀 Montre-moi!</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Interactive Counting -->
+                <div class="counting-help">
+                    <button class="btn-count" id="count-start">👆 Compte le début</button>
+                    <button class="btn-count" id="count-remove">👆 Compte ceux à enlever</button>
+                    <button class="btn-count" id="count-remaining">👆 Compte ce qui reste</button>
+                </div>
+                
+                <!-- Answer Section -->
+                <div class="answer-section">
+                    <div class="equation-display">
+                        <span id="eq-start">8</span> - <span id="eq-remove">3</span> = <span id="eq-result">?</span>
+                    </div>
+                    <div class="answer-input-area">
+                        <input type="number" id="subtraction-answer" min="0" max="20" placeholder="?">
+                        <button class="btn-verify" id="verify-subtraction">✓ Vérifier</button>
+                    </div>
+                    <div class="action-buttons">
+                        <button class="btn-action" id="new-subtraction">🎲 Nouveau Calcul</button>
+                    </div>
+                </div>
+                
+                <!-- Visual Feedback -->
+                <div class="visual-feedback" id="subtraction-feedback"></div>
+            </div>
+        </div>
+
+        <!-- Histoires de calcul Activity -->
+        <div class="activity-content hidden" id="histoires-activity">
+            <h2>Histoires de calcul</h2>
+            
+            <div class="story-container">
+                <!-- Story Problem Display -->
+                <div class="story-problem">
+                    <div class="story-text" id="story-text">
+                        Léo a 4 bonbons. Il en reçoit 2. Combien en a-t-il maintenant ?
+                    </div>
+                    <button class="btn-listen" id="story-listen">🔊 Écouter l'histoire</button>
+                </div>
+                
+                <!-- Visual Story Display -->
+                <div class="story-visual">
+                    <div class="story-scene" id="story-scene">
+                        <!-- Character -->
+                        <div class="character" id="story-character">
+                            <div class="character-name" id="character-name">Léo</div>
+                            <div class="character-avatar">👦</div>
+                        </div>
+                        
+                        <!-- Objects visualization -->
+                        <div class="story-objects">
+                            <div class="objects-group" id="story-initial">
+                                <div class="group-label">Au début:</div>
+                                <div class="objects-display" id="initial-objects"></div>
+                            </div>
+                            
+                            <div class="story-action" id="story-action">
+                                <div class="action-symbol" id="action-symbol">➕</div>
+                                <div class="action-text" id="action-text">Il en reçoit</div>
+                            </div>
+                            
+                            <div class="objects-group" id="story-change">
+                                <div class="group-label" id="change-label">Il reçoit:</div>
+                                <div class="objects-display" id="change-objects"></div>
+                            </div>
+                            
+                            <div class="story-equals">=</div>
+                            
+                            <div class="objects-group result-group" id="story-result">
+                                <div class="group-label">Maintenant:</div>
+                                <div class="objects-display" id="result-objects"></div>
+                                <div class="answer-input">
+                                    <input type="number" id="story-answer" min="0" max="20" placeholder="?">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Story Controls -->
+                <div class="story-controls">
+                    <button class="btn-count" id="show-story">👀 Montre l'histoire</button>
+                    <button class="btn-verify" id="verify-story">✓ Vérifier</button>
+                    <button class="btn-action" id="new-story">📖 Nouvelle histoire</button>
+                </div>
+                
+                <!-- Story Feedback -->
+                <div class="visual-feedback" id="story-feedback"></div>
+            </div>
+        </div>
+
+        <!-- GramsNeural Footer -->
+        <div class="gramsneural-footer">
+            <img src="gramsneural-logo.svg" alt="Technology by GrammsNeural(FR)" class="gramsneural-logo">
+        </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- AI Integration Scripts -->
+    <script src="compat.js"></script>
+    <script src="decomposition-script.js"></script>
+</body>
+</html>

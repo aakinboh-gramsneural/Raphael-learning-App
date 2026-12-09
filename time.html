@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time - Horloge, Minuteur et Alarme</title>
+    <link rel="stylesheet" href="main-style.css">
+    <link rel="stylesheet" href="time-style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <h1>📚 Visual–spatial Math CP</h1>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="home.html">
+                        <span class="icon">🏠</span>
+                        <span class="text">Accueil</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="nombres-quantites.html">
+                        <span class="icon">🔢</span>
+                        <span class="text">Nombres et Quantités</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html">
+                        <span class="icon">🎯</span>
+                        <span class="text">Dizaines et Unités</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="decomposition.html">
+                        <span class="icon">🧮</span>
+                        <span class="text">Calculer</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="apprendre.html">
+                        <span class="icon">📚</span>
+                        <span class="text">Apprendre</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="lire.html">
+                        <span class="icon">📖</span>
+                        <span class="text">Lire</span>
+                    </a>
+                </li>
+                <li class="nav-item active">
+                    <a href="time.html">
+                        <span class="icon">⏰</span>
+                        <span class="text">Time</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="game-container">
+                <div class="header">
+                    <h1>⏰ Time ⏰</h1>
+                </div>
+
+                <!-- Activity Selector -->
+                <div class="activity-selector">
+                    <button class="activity-btn active" data-activity="clock">🕐 Clock</button>
+                    <button class="activity-btn" data-activity="timer">⏱️ Timer</button>
+                    <button class="activity-btn" data-activity="alarm">⏰ Alarm</button>
+                </div>
+
+                <!-- Clock Activity -->
+                <div class="activity-content" id="clock-activity">
+                    <h2>Horloge</h2>
+                    <div class="clock-container">
+                        <div class="digital-clock" id="digital-clock">00:00:00</div>
+                        <div class="analog-clock">
+                            <div class="clock-face">
+                                <div class="hand hour-hand" id="hour-hand"></div>
+                                <div class="hand minute-hand" id="minute-hand"></div>
+                                <div class="hand second-hand" id="second-hand"></div>
+                                <div class="center-dot"></div>
+                            </div>
+                        </div>
+                        <div class="date-display" id="date-display"></div>
+                    </div>
+                </div>
+
+                <!-- Timer Activity -->
+                <div class="activity-content hidden" id="timer-activity">
+                    <h2>Chronomètre</h2>
+                    <div class="timer-container">
+                        <div class="timer-display" id="timer-display">00:00:00</div>
+                        <div class="timer-controls">
+                            <div class="timer-buttons">
+                                <button class="btn-timer" id="start-timer">▶️ Start</button>
+                                <button class="btn-timer" id="pause-timer" disabled>⏸️ Pause</button>
+                                <button class="btn-timer" id="reset-timer">🔄 Reset</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Alarm Activity -->
+                <div class="activity-content hidden" id="alarm-activity">
+                    <h2>Alarme</h2>
+                    <div class="alarm-container">
+                        <div class="current-time-display" id="alarm-current-time">00:00:00</div>
+                        <div class="alarm-settings">
+                            <div class="time-inputs">
+                                <div class="input-group">
+                                    <label>Heures</label>
+                                    <input type="number" id="alarm-hours" min="0" max="23" value="7">
+                                </div>
+                                <div class="input-group">
+                                    <label>Minutes</label>
+                                    <input type="number" id="alarm-minutes" min="0" max="59" value="0">
+                                </div>
+                            </div>
+                            <div class="alarm-buttons">
+                                <button class="btn-alarm" id="set-alarm">⏰ Set Alarm</button>
+                                <button class="btn-alarm" id="stop-alarm" disabled>🔕 Stop Alarm</button>
+                            </div>
+                            <div class="alarm-status" id="alarm-status"></div>
+                        </div>
+                        <div class="alarm-list" id="alarm-list"></div>
+                    </div>
+                </div>
+
+                <!-- GramsNeural Footer -->
+                <div class="gramsneural-footer">
+                    <img src="gramsneural-logo.svg" alt="Technology by GrammsNeural(FR)" class="gramsneural-logo">
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="compat.js"></script>
+    <script src="time-script.js"></script>
+</body>
+</html>

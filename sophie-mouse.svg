@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Mouse character - Sophie -->
+  
+  <!-- Ears (large round) -->
+  <circle cx="65" cy="70" r="35" fill="#E8B4D4" stroke="#D896BC" stroke-width="3"/>
+  <circle cx="135" cy="70" r="35" fill="#E8B4D4" stroke="#D896BC" stroke-width="3"/>
+  <circle cx="65" cy="75" r="20" fill="#FFE0F0"/>
+  <circle cx="135" cy="75" r="20" fill="#FFE0F0"/>
+  
+  <!-- Head -->
+  <circle cx="100" cy="110" r="55" fill="#E8B4D4"/>
+  
+  <!-- Face highlight -->
+  <ellipse cx="100" cy="130" rx="40" ry="35" fill="#FFE0F0"/>
+  
+  <!-- Eyes -->
+  <circle cx="85" cy="105" r="10" fill="#333"/>
+  <circle cx="115" cy="105" r="10" fill="#333"/>
+  <circle cx="88" cy="102" r="4" fill="#FFF"/>
+  <circle cx="118" cy="102" r="4" fill="#FFF"/>
+  
+  <!-- Eyelashes -->
+  <line x1="78" y1="100" x2="73" y2="95" stroke="#333" stroke-width="2" stroke-linecap="round"/>
+  <line x1="80" y1="98" x2="76" y2="92" stroke="#333" stroke-width="2" stroke-linecap="round"/>
+  <line x1="122" y1="100" x2="127" y2="95" stroke="#333" stroke-width="2" stroke-linecap="round"/>
+  <line x1="120" y1="98" x2="124" y2="92" stroke="#333" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Nose -->
+  <ellipse cx="100" cy="125" rx="8" ry="6" fill="#FF69B4"/>
+  
+  <!-- Mouth (cute smile) -->
+  <path d="M 90 135 Q 100 142 110 135" stroke="#333" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  
+  <!-- Whiskers -->
+  <line x1="55" y1="120" x2="80" y2="122" stroke="#333" stroke-width="2"/>
+  <line x1="55" y1="128" x2="80" y2="128" stroke="#333" stroke-width="2"/>
+  <line x1="55" y1="136" x2="80" y2="134" stroke="#333" stroke-width="2"/>
+  <line x1="145" y1="120" x2="120" y2="122" stroke="#333" stroke-width="2"/>
+  <line x1="145" y1="128" x2="120" y2="128" stroke="#333" stroke-width="2"/>
+  <line x1="145" y1="136" x2="120" y2="134" stroke="#333" stroke-width="2"/>
+  
+  <!-- Bow on head -->
+  <ellipse cx="80" cy="60" rx="18" ry="12" fill="#FF69B4" transform="rotate(-30 80 60)"/>
+  <ellipse cx="120" cy="60" rx="18" ry="12" fill="#FF69B4" transform="rotate(30 120 60)"/>
+  <circle cx="100" cy="55" r="8" fill="#FF1493"/>
+  <circle cx="95" cy="53" r="3" fill="#FFF" opacity="0.6"/>
+  
+  <!-- Cheeks (blush) -->
+  <circle cx="70" cy="125" r="8" fill="#FFB6C1" opacity="0.6"/>
+  <circle cx="130" cy="125" r="8" fill="#FFB6C1" opacity="0.6"/>
+</svg>

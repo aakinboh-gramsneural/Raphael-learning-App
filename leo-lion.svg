@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Lion character - Léo -->
+  
+  <!-- Mane (orange/yellow) -->
+  <circle cx="100" cy="100" r="85" fill="#FF9933" opacity="0.9"/>
+  <circle cx="60" cy="60" r="25" fill="#FFB366"/>
+  <circle cx="140" cy="60" r="25" fill="#FFB366"/>
+  <circle cx="50" cy="100" r="25" fill="#FFB366"/>
+  <circle cx="150" cy="100" r="25" fill="#FFB366"/>
+  <circle cx="60" cy="140" r="25" fill="#FFB366"/>
+  <circle cx="140" cy="140" r="25" fill="#FFB366"/>
+  
+  <!-- Face (tan) -->
+  <circle cx="100" cy="100" r="60" fill="#FFD699"/>
+  
+  <!-- Ears -->
+  <ellipse cx="70" cy="60" rx="20" ry="25" fill="#FFB366"/>
+  <ellipse cx="130" cy="60" rx="20" ry="25" fill="#FFB366"/>
+  <ellipse cx="70" cy="65" rx="12" ry="15" fill="#FFD699"/>
+  <ellipse cx="130" cy="65" rx="12" ry="15" fill="#FFD699"/>
+  
+  <!-- Eyes -->
+  <circle cx="85" cy="95" r="8" fill="#333"/>
+  <circle cx="115" cy="95" r="8" fill="#333"/>
+  <circle cx="87" cy="93" r="3" fill="#FFF"/>
+  <circle cx="117" cy="93" r="3" fill="#FFF"/>
+  
+  <!-- Nose -->
+  <ellipse cx="100" cy="110" rx="12" ry="10" fill="#CC6633"/>
+  
+  <!-- Mouth (smile) -->
+  <path d="M 85 120 Q 100 130 115 120" stroke="#333" stroke-width="3" fill="none" stroke-linecap="round"/>
+  
+  <!-- Whiskers -->
+  <line x1="50" y1="105" x2="75" y2="105" stroke="#333" stroke-width="2"/>
+  <line x1="50" y1="115" x2="75" y2="110" stroke="#333" stroke-width="2"/>
+  <line x1="150" y1="105" x2="125" y2="105" stroke="#333" stroke-width="2"/>
+  <line x1="150" y1="115" x2="125" y2="110" stroke="#333" stroke-width="2"/>
+  
+  <!-- Crown (to show he's special) -->
+  <path d="M 75 45 L 80 55 L 85 45 L 90 55 L 95 45 L 100 55 L 105 45 L 110 55 L 115 45 L 120 55 L 125 45 L 120 60 L 80 60 Z" fill="#FFD700" stroke="#FFA500" stroke-width="2"/>
+  <circle cx="80" cy="50" r="3" fill="#FF6B6B"/>
+  <circle cx="100" cy="50" r="3" fill="#FF6B6B"/>
+  <circle cx="120" cy="50" r="3" fill="#FF6B6B"/>
+</svg>
