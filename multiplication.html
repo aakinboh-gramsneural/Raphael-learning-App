@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚽ Tirs au But - Multiplications</title>
+    <link rel="stylesheet" href="main-style.css">
+    <link rel="stylesheet" href="multiplication-style.css">
+</head>
+<body>
+    <div class="app-container">
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <h1>⚽ Barça Math CE1</h1>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="home.html"><span class="icon">🏠</span><span class="text">Accueil</span></a></li>
+                <li class="nav-item"><a href="nombres-quantites.html"><span class="icon">🔢</span><span class="text">Nombres et Quantités</span></a></li>
+                <li class="nav-item"><a href="index.html"><span class="icon">🎯</span><span class="text">Dizaines et Unités</span></a></li>
+                <li class="nav-item"><a href="decomposition.html"><span class="icon">🧮</span><span class="text">Calculer</span></a></li>
+                <li class="nav-item"><a href="apprendre.html"><span class="icon">📚</span><span class="text">Apprendre</span></a></li>
+                <li class="nav-item"><a href="lire.html"><span class="icon">📖</span><span class="text">Lire</span></a></li>
+                <li class="nav-item"><a href="time.html"><span class="icon">⏰</span><span class="text">Time</span></a></li>
+                <li class="nav-item active"><a href="multiplication.html"><span class="icon">⚽</span><span class="text">Multiplications</span></a></li>
+            </ul>
+        </nav>
+        <main class="main-content">
+            <div class="match-header">
+                <div class="team-badge">🔵🔴</div>
+                <h1 id="table-title">Table de 2</h1>
+                <div class="match-score">
+                    <span class="goals-label">Buts:</span>
+                    <span id="goals">0</span>
+                </div>
+            </div>
+            <div class="stadium">
+                <div class="goal">
+                    <div class="goal-net"></div>
+                    <div class="goalkeeper" id="keeper">🧤</div>
+                </div>
+                <div class="ball" id="ball">⚽</div>
+            </div>
+            <div class="match-info">
+                <div class="question-zone">
+                    <h2 id="question">3 × 4 = ?</h2>
+                </div>
+                <div class="answers" id="answers">
+                    <button class="answer-btn" id="ans0"></button>
+                    <button class="answer-btn" id="ans1"></button>
+                    <button class="answer-btn" id="ans2"></button>
+                </div>
+                <div class="commentary" id="commentary">Prêt pour le coup d'envoi? Choisis ta table!</div>
+                <div class="table-picker" id="table-picker">
+                    <button class="table-btn" data-table="2">× 2</button>
+                    <button class="table-btn" data-table="5">× 5</button>
+                    <button class="table-btn" data-table="10">× 10</button>
+                    <button class="table-btn" data-table="3">× 3</button>
+                    <button class="table-btn" data-table="4">× 4</button>
+                </div>
+                <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+            </div>
+        </main>
+    </div>
+    <script src="compat.js"></script>
+    <script src="multiplication-script.js"></script>
+</body>
+</html>

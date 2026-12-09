@@ -101,34 +101,34 @@ const celebration = document.getElementById('celebration');
 
 // Funny phrases
 const leoPhrases = [
-    "Roar! Bravo!",
-    "Génial! Tu es super fort!",
-    "Super! Continue comme ça!",
-    "Bravo! Léo est content!",
-    "Léo est très fier de toi!"
+    "GOOOAL! Quel tir, Raphael!",
+    "Mais c'est Messi! Tu es trop fort!",
+    "Barça gagne grâce à toi! Continue!",
+    "Quel frappe! Léo est fou de joie!",
+    "Comme au Camp Nou! Bravo!"
 ];
 
 const sophiePhrases = [
-    "Bien joué champion! Tu es un champion!",
-    "Excellent travail! Continue!",
-    "Tu es un vrai héros!",
-    "Fantastique! Tu es incroyable!",
-    "Sophie est très fier de toi!"
+    "But magnifique! Visca el Barça!",
+    "Passe décisive! Tu es un champion!",
+    "Quel contrôle! Tu joues comme Yamal!",
+    "Frappe imparable! Incroyable!",
+    "Sophie fait la ola pour toi!"
 ];
 
 const fartJokes = [
-    "Prout! Oups, essaie encore!",
-    "Oh non! Un petit prout! Réessaie!",
-    "Léo a fait un prout! Allez, encore une fois!",
-    "Prout prout! Ce n'est pas grave, réessaie!",
-    "Oh là là! Un gros prout! Essaie encore!"
+    "Prout! Le gardien a loupé le ballon! Essaie encore!",
+    "Oh non! Tir à côté! Allez, une nouvelle attaque!",
+    "Prout prout! Hors-jeu! Réessaie!",
+    "Aïe! Le ballon est sorti! Tu vas y arriver!",
+    "Oh là là! Arrêt du gardien! Encore un tir!"
 ];
 
 const encouragements = [
-    "Tu peux le faire! Allez!",
-    "Encore un petit effort! Tu y es presque!",
-    "Presque! Continue, tu vas y arriver!",
-    "Tu es sur la bonne voie! Essaie encore!"
+    "Allez Raphael, c'est parti pour l'attaque!",
+    "Encore un petit effort! Tu es dans la surface!",
+    "Presque! Le ballon touche le poteau!",
+    "Bonne équipe! Barça croit en toi!"
 ];
 
 // Sound effects (using Web Audio API)
@@ -303,7 +303,7 @@ async function startNewRound() {
             }
         } else {
             // Fallback to original logic
-            const maxNumber = Math.min(20 + (level * 10), 99);
+            const maxNumber = Math.min(30 + (level * 15), 99);
             currentNumber = Math.floor(Math.random() * maxNumber) + 1;
             correctTens = Math.floor(currentNumber / 10);
             correctOnes = currentNumber % 10;
@@ -312,7 +312,7 @@ async function startNewRound() {
     } catch (error) {
         console.error('Error generating AI problem:', error);
         // Fallback to original logic
-        const maxNumber = Math.min(20 + (level * 10), 99);
+        const maxNumber = Math.min(30 + (level * 15), 99);
         currentNumber = Math.floor(Math.random() * maxNumber) + 1;
         correctTens = Math.floor(currentNumber / 10);
         correctOnes = currentNumber % 10;
